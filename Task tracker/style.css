@@ -1,0 +1,61 @@
+body {
+  font-family: Arial, sans-serif;
+  margin:  0 auto;
+  padding: 0 auto;
+  background-color: #f4f4f4;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+#app {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+}
+header {
+  display: drop;
+  width: auto; /* Let text take natural width */
+  overflow: visible; /* Don’t clip text */
+  height: 50%;
+  box-sizing: border-box; /* Include padding and border in height */
+   text-align: center;
+   border-bottom: 2px solid #a11111;
+  font-size: 2rem;
+   white-space: nowrap;
+   font-weight: bold;
+    text-shadow: 0 0 10px #232525, 0 0 20px #ade1e4, 0 0 40px #17191a;
+    color: #fff;/*make sure text is visible on the dark background
+  justify-content: center;
+  background: linear-gradient(to right, #4facfe, #00f2fe);
+  padding: 20px;
+  border-bottom: 3px 4px 6px 4px 6px  solid #a11111;
+  opacity: 1;/*ensure its not hidden by the background*/
+}
+
+
+h1 {
+  color: #a11111;
+  display: block;
+  font-style: italic;
+  border-bottom: 2px solid #a11111;
+
+}
+nav ul :hover {
+  color: #dce0dc;
+  font-weight: bold;
+  background-color: black;
+  border-bottom: 2px solid #dce0dc;
+
+}
+li {
+  list-style: lower-roman;
+  margin: 0 10px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
